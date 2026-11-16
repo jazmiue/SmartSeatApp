@@ -13,3 +13,8 @@
 .externalNativeBuild
 .cxx
 local.properties
+**/build/
+*.jks
+*.keystore
+serviceAccountKey.json
+*service-account*.json
